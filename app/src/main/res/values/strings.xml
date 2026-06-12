@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NeighborBoard</string>
+
+    <!-- Login -->
+    <string name="login_title">NeighborBoard</string>
+    <string name="login_tagline">Your building. Your board.</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Log In</string>
+    <string name="btn_create_account">Create Account</string>
+    <string name="login_no_account">Don\'t have an account?</string>
+    <string name="error_empty_email">Please enter your email</string>
+    <string name="error_empty_password">Please enter your password</string>
+    <string name="error_invalid_credentials">Invalid email or password</string>
+
+    <!-- Create Account -->
+    <string name="create_account_title">Create Account</string>
+    <string name="hint_display_name">Display Name</string>
+    <string name="hint_building_code">Building / Apartment Code</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_register">Create Account</string>
+    <string name="have_account">Already have an account? Log In</string>
+    <string name="building_code_helper">Enter the code provided by your building manager</string>
+    <string name="error_empty_name">Please enter a display name</string>
+    <string name="error_empty_building">Please enter a building code</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_email_taken">An account with that email already exists</string>
+    <string name="error_short_password">Password must be at least 6 characters</string>
+
+    <!-- Home Feed -->
+    <string name="home_title">Community Board</string>
+    <string name="filter_all">All</string>
+    <string name="filter_events">Events</string>
+    <string name="filter_free_items">Free Items</string>
+    <string name="filter_lost_found">Lost &amp; Found</string>
+    <string name="filter_help">Help Requests</string>
+    <string name="btn_create_post">+ New Post</string>
+    <string name="feed_empty">No posts yet. Be the first to post!</string>
+    <string name="menu_profile">My Profile</string>
+    <string name="menu_logout">Log Out</string>
+
+    <!-- Create Post -->
+    <string name="create_post_title">Create Post</string>
+    <string name="hint_post_title">Post Title</string>
+    <string name="hint_post_details">Add details about your post…</string>
+    <string name="label_select_category">Select a Category</string>
+    <string name="btn_submit_post">Post to Board</string>
+    <string name="error_empty_title">Please enter a post title</string>
+    <string name="error_no_category">Please select a category</string>
+    <string name="post_success">Post submitted!</string>
+
+    <!-- Post Details -->
+    <string name="post_details_title">Post Details</string>
+    <string name="label_comments">Comments</string>
+    <string name="hint_add_comment">Add a comment…</string>
+    <string name="btn_send">Send</string>
+    <string name="btn_like">Like</string>
+    <string name="no_comments">No comments yet. Start the conversation!</string>
+    <string name="error_empty_comment">Comment cannot be empty</string>
+    <string name="liked">Liked!</string>
+
+    <!-- Profile -->
+    <string name="profile_title">My Profile</string>
+    <string name="label_display_name">Display Name</string>
+    <string name="label_email">Email</string>
+    <string name="label_building">Building</string>
+    <string name="label_posts">My Posts</string>
+    <string name="btn_logout">Log Out</string>
+    <string name="btn_edit_profile">Edit Profile</string>
+    <string name="profile_updated">Profile updated!</string>
+
+    <!-- Shared -->
+    <string name="btn_back">Back</string>
+    <string name="btn_cancel">Cancel</string>
+</resources>
